@@ -1,4 +1,4 @@
-#  Sentiment Alpha: Crypto Trading Analysis
+#  Sentiment Driven Crypto Trading Analysis
 
 ##  Overview
 This project analyzes how Bitcoin market sentiment (Fear & Greed Index) impacts trader performance using historical trading data from Hyperliquid. The goal is to uncover patterns in profitability, risk behavior, and decision-making under different market conditions.
